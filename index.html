@@ -3,10 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FlorHerna</title>
+    <title>FlorHerna | Botellas de Vino Personalizadas</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Tipografías sofisticadas desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    
+
+    <!-- Encabezado / Navegación -->
+    <header class="header">
+        <div class="logo">FlorHerna</div>
+        <nav class="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Colecciones</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Sección Hero (Principal) -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>El arte de regalar historias </h1>
+            <p>Personalizamos el vino perfecto para tus momentos más memorables. Diseños exclusivos grabados con pasión.</p>
+            <a href="#productos" class="btn-primary">Ver Colecciones</a>
+        </div>
+    </section>
+
+    <!-- Sección de Productos / Galería -->
+    <section id="productos" class="products-section">
+        <h2>Nuestras Ediciones Especiales</h2>
+        <p class="subtitle">Cada botella es una obra de arte única para tu mesa o evento</p>
+        
+        <div class="products-grid">
+            <!-- Producto 1 -->
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=600&auto=format&fit=crop');"></div>
+                <div class="product-info">
+                    <h3>Edición Aniversario</h3>
+                    <p>Grabados delicados ideales para bodas, aniversarios y momentos que merecen durar para siempre.</p>
+                </div>
+            </div>
+            <!-- Producto 2 -->
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?q=80&w=600&auto=format&fit=crop');"></div>
+                <div class="product-info">
+                    <h3>Corporativos Premium</h3>
+                    <p>Lleva la identidad de tu empresa a otro nivel con un obsequio sofisticado, cálido y memorable.</p>
+                </div>
+            </div>
+            <!-- Producto 3 -->
+            <div class="product-card">
+                <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1569919659476-f0852f6834b7?q=80&w=600&auto=format&fit=crop');"></div>
+                <div class="product-info">
+                    <h3>Diseños de Autor</h3>
+                    <p>Ilustraciones y tipografías personalizadas para los amantes del detalle y el buen gusto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer id="contacto" class="footer">
+        <div class="footer-content">
+            <p class="footer-brand-phrase">"El vino habla pero el tuyo dice tu nombre"</p>
+            <p class="footer-sub">Haz realidad tu diseño hoy mismo de la mano de FlorHerna.</p>
+            <a href="https://wa.me/526647548615?text=Hola%20FlorHerna,%20me%20gustaría%20cotizar%20una%20botella%20de%20vino%20personalizada." class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" class="icon-whatsapp">
+                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.488 1.451 5.42 1.452 5.416 0 9.825-4.379 9.829-9.76a9.752 9.752 0 0 0-2.872-6.918 9.756 9.756 0 0 0-6.91-2.867C6.634 3.069 2.224 7.45 2.221 12.83c-.001 1.939.506 3.829 1.472 5.432l-.979 3.575 3.673-.956zM17.92 14.54c-.26-.13-1.536-.759-1.77-.844-.236-.086-.407-.13-.578.13-.171.259-.663.844-.813 1.013-.15.17-.3.189-.56.06-1.22-.61-2.333-1.121-3.177-2.57-.22-.38.22-.353.63-1.173.07-.14.03-.26-.02-.36-.05-.1-.41-1.012-.56-1.375-.15-.353-.3-.305-.41-.311-.1-.005-.22-.006-.34-.006-.12 0-.31.045-.47.22-.16.174-.61.597-.61 1.456 0 .86.62 1.69.71 1.81.09.12 1.22 1.865 2.96 2.61.41.18.74.28.99.36.42.13.8.11 1.1.07.34-.05 1.536-.628 1.75-1.236.21-.607.21-1.127.15-1.236-.06-.11-.23-.17-.49-.3z"/>
+                </svg>
+                Contactar por WhatsApp
+            </a>
+            <div class="credits">
+                <p>&copy; 2026 FlorHerna. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
 </body>
 </html>
